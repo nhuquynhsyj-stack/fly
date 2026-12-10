@@ -1,0 +1,15 @@
+HUONG DAN UP LEN GITHUB - XEP TAI TAXI XANH
+1. Giai nen file zip nay ra, duoc thu muc xep-tai-taxi-xanh
+2. Doi ten file: gitignore.txt -> .gitignore
+3. Tao thu muc .github/workflows/ va copy file deploy.yml vao do
+   (tren GitHub web: Add file > Create new file > .github/workflows/deploy.yml, paste noi dung file deploy.yml)
+4. Tao repo moi tren github.com/new ten xep-tai-taxi-xanh, Public
+5. Chay lenh:
+   git init
+   git add .
+   git commit -m "Xep Tai Taxi Xanh - Can Tho"
+   git branch -M main
+   git remote add origin https://github.com/<ten-ban>/xep-tai-taxi-xanh.git
+   git push -u origin main
+6. Vao repo > Settings > Pages > Source chon GitHub Actions
+7. Doi 1-2 phut, mo link: https://<ten-ban>.github.io/xep-tai-taxi-xanh/
